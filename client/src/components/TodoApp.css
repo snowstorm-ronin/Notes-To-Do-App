@@ -1,0 +1,162 @@
+.todo-layout {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 70px);
+}
+
+.todo-sidebar {
+  width: 280px;
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-right: 1px solid var(--border-light);
+  overflow-y: auto;
+}
+
+.todo-sidebar h2 {
+  color: var(--deep-red);
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.new-list-form {
+  display: flex;
+  margin-bottom: 1rem;
+}
+
+.new-list-form input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid var(--border-light);
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.new-list-form button {
+  background: var(--burnt-orange);
+  color: white;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.todo-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-sidebar li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--dark-brown);
+}
+
+.todo-sidebar li:hover {
+  background: var(--soft-peach);
+}
+
+.todo-sidebar li.selected {
+  background: var(--golden);
+  color: white;
+  font-weight: 600;
+}
+
+.delete-list-btn {
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  opacity: 0.7;
+  font-size: 0.9rem;
+}
+
+.delete-list-btn:hover {
+  opacity: 1;
+}
+
+.todo-main {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.list-title {
+  color: var(--dark-brown);
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.add-item-row {
+  display: flex;
+  margin-bottom: 1.5rem;
+}
+
+.add-item-row input {
+  flex: 1;
+  padding: 0.6rem;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.add-item-row button {
+  margin-left: 0.5rem;
+  background: var(--carrot);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0 1.2rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.todo-items {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-items li {
+  display: flex;
+  align-items: center;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.todo-items li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.todo-items input[type="checkbox"] {
+  margin-right: 0.8rem;
+  transform: scale(1.3);
+  accent-color: var(--burnt-orange);
+  cursor: pointer;
+}
+
+.delete-item-btn {
+  margin-left: auto;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  opacity: 0.6;
+}
+
+.delete-item-btn:hover {
+  opacity: 1;
+}
+
+.empty-message {
+  color: #aaa;
+  font-style: italic;
+  margin-top: 2rem;
+}

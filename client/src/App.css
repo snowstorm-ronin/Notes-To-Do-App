@@ -1,0 +1,68 @@
+:root {
+  --warm-cream: #FFF7F0;
+  --soft-peach: #FFEAD2;
+  --burnt-orange: #D35400;
+  --golden: #F39C12;
+  --carrot: #E67E22;
+  --deep-red: #C0392B;
+  --dark-brown: #5D4037;
+  --text-dark: #3E2723;
+  --card-bg: #FFF0E0;
+  --border-light: #FDE0C8;
+  --white: #FFFFFF;
+  --shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--warm-cream);
+  color: var(--text-dark);
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.nav-btn {
+  padding: 0.8rem 2rem;
+  border: 2px solid var(--border-light);
+  border-radius: 30px;
+  background: var(--white);
+  color: var(--dark-brown);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.nav-btn:hover {
+  background: var(--soft-peach);
+}
+
+.nav-btn.active {
+  background: var(--burnt-orange);
+  color: var(--white);
+  border-color: var(--burnt-orange);
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+}
